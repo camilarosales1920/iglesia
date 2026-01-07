@@ -1,0 +1,91 @@
+objetivo: informar a los miembros y atraer nuevos miembros
+
+audiencia: todo tipo de publico
+
+paginas
+
+1. inicio: 
+Un banner atractivo con el nombre de la iglesia y un mensaje de bienvenida.
+Próximos días y horarios de servicios (muy visible).
+Botones claros para "Ver Predica en Vivo", "Ofrendar", "Contacto".
+Un breve video de bienvenida del pastor.
+
+2. ministerios:
+
+ministerios jovenes
+ministerios salem kids
+ministerios ujieres.
+ministerio de alabanza.
+ministerio de matrimonios.
+ministerio de audio visual
+
+En cada sub-página, describe el ministerio, quién lo lidera, cuándo se reúnen y qué hacen. Usa fotos de los miembros.
+
+
+3. Predicas en Vivo:
+
+por medio de YouTube live
+
+Para las predicas grabadas: crear una una sección de "Predicas" donde subes los videos de YouTube pasados que se hicieron en el en vivo.
+
+
+4. Información de los Pastores:
+
+Crea una página "Nuestros Pastores" .
+Incluye una foto profesional de cada pastor, una breve biografía, su visión y su rol en la iglesia. 
+
+5. Devocional Diario
+
+Crea una "Categoría" llamada "Devocional".
+Cada día, escribe una nueva entrada (post).
+Asigna esa entrada a la categoría "Devocional".
+En el menú de tu web, puedes poner un enlace que lleve directamente a todas las entradas de la categoría "Devocional".
+
+
+6. Donaciones, Ofrendas y Diezmos
+Esta función debe ser segura, transparente y fácil de usar.
+
+Lo conectas con una pasarela de pago  PayPal.
+
+Crear un "formulario de donación" para  "Diezmo", "Ofrenda General", "Donación para un proyecto específico".
+
+Puedes añadir la opción de donaciones recurrentes (mensuales), que es muy útil para el sostenimiento de la iglesia.
+Coloca el formulario en una página "Ofrendar" y también como un botón en la barra lateral o en el menú principal.
+
+7. Página de Contacto y Peticiones de Oración:
+
+Crea un nuevo formulario.
+
+Añade los campos que necesitas: Nombre, Email, Teléfono (opcional), y un área de texto grande para "Cuéntanos tu petición de oración".
+
+Importante: Añade una casilla de verificación con un texto como: "Acepto que mi petición sea tratada con confidencialidad y será compartida con el equipo de oración".
+
+Configura para que las peticiones lleguen a un correo electrónico específico (ej: oraciones@iglesia.com).
+
+Inserta este formulario en una página de "Contacto" o "Peticiones de Oración".
+
+8 Diseño y Buenas Prácticas:
+
+Diseño Responsivo : Asegúrate de que tu sitio se vea perfecto en teléfonos móviles
+
+Navegación Sencilla: El menú debe ser claro: Inicio, Servicios, Ministerios, En Vivo, Devocional, Ofrendar, Contacto.
+
+Imágenes de Alta Calidad: Usa fotos reales de tu comunidad. Evita las fotos de archivo genéricas. La autenticidad genera conexión.
+
+
+
+9. pagina de asistencia:
+
+debes una pagina donde muestre las opciones para crear formularios por parte del administrador para la asistencia de los servicios,  aspirantes para los ministerios y eventos que se hagan en la iglesia
+
+
+vas a crear un sitio web con boostrap php y js, creearas la base de datos en español, incluiras seguridad 
+
+tner en cuenta:
+cada pagina debe tener un css aparte pero si hay variables o botones  que hacen las mismas funciones  y color en cada pagina hacer un css general para ello igual que con js
+
+crearas las apis necesarias tambias crearas las api para llegar al lugar por medio de google maps
+
+los colores que utilizaras son 
+amarillo, azul suave, morado, blanco, y rojo 
+el sitio web se debe ver estetico profecional y absesible para el usuario.

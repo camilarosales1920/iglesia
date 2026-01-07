@@ -1,0 +1,74 @@
+/iglesia-web/
+├── assets/
+│   ├── css/
+│   │   ├── general.css
+│   │   ├── inicio.css
+│   │   ├── ministerios.css
+│   │   ├── predicas.css
+│   │   ├── pastores.css
+│   │   ├── devocional.css
+│   │   ├── donaciones.css
+│   │   ├── contacto.css
+│   │   └── asistencia.css
+│   ├── js/
+│   │   ├── general.js
+│   │   ├── inicio.js
+│   │   ├── ministerios.js
+│   │   ├── predicas.js
+│   │   ├── pastores.js
+│   │   ├── devocional.js
+│   │   ├── donaciones.js
+│   │   ├── contacto.js
+│   │   └── asistencia.js
+│   ├── images/
+│   │   ├── banners/
+│   │   ├── pastores/
+│   │   ├── ministerios/
+│   │   └── eventos/
+│   └── videos/
+├── config/
+│   ├── database.php
+│   ├── security.php
+│   └── constants.php
+├── includes/
+│   ├── header.php
+│   ├── footer.php
+│   ├── navbar.php
+│   └── functions.php
+├── api/
+│   ├── google-maps.php
+│   ├── youtube-api.php
+│   ├── paypal-api.php
+│   └── asistencia-api.php
+├── admin/
+│   ├── index.php
+│   ├── devocionales.php
+│   ├── eventos.php
+│   ├── asistencias.php
+│   └── peticiones.php
+├── pages/
+│   ├── inicio.php
+│   ├── ministerios.php
+│   ├── predicas.php
+│   ├── pastores.php
+│   ├── devocional.php
+│   ├── donaciones.php
+│   ├── contacto.php
+│   └── asistencia.php
+├── index.php
+├── .htaccess
+└── README.md
+
+
+
+
+
+CREATE TABLE `ensenanzas` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `titulo` varchar(255) NOT NULL,
+  `video_id` varchar(20) NOT NULL,
+  `descripcion` text DEFAULT NULL,
+  `fecha_publicacion` timestamp NOT NULL DEFAULT current_timestamp(),
+  `predicador` varchar(100) DEFAULT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
